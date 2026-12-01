@@ -1,11 +1,11 @@
 cask "ioruba" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.10.6"
-  sha256 arm:   "8f85a14a4eb2dd62f59a68efb2d46404c76e1c718a61a75bac29b074a67dd8fa",
-         intel: "85248c4d9be15356f5fba689e3f529d14f9ba290440cdbb090fc5a9262e71f4a"
+  version "1.11.0"
+  sha256 arm:   "687437d31d8a33cec54a7e89150375134f121ca7f1336a4dd461f985e99c7469",
+         intel: "6d966505e5f5ec4f19c413b390e022c6e0ab095efc6a7f2f5ec576d859e9d685"
 
-  url "https://github.com/bernardopg/ioruba/releases/download/v1.10.6/Ioruba_1.10.6_#{arch}.app.tar.gz",
+  url "https://github.com/bernardopg/ioruba/releases/download/v1.11.0/Ioruba_1.11.0_#{arch}.app.tar.gz",
       verified: "github.com/bernardopg/ioruba/"
   name "Ioruba"
   desc "Tactile audio mixer for Arduino-based control surfaces"
